@@ -1,0 +1,29 @@
+
+
+### POST
+POST http://localhost/sistema/cliente.php
+Content-Type: application/json
+
+{
+    "nome": "João",
+    "sobrenome": "Silva",
+    "email": "joao.silva@example.com",
+    "telefone": "(11) 99999-9999"
+}
+
+### GET ALL
+GET http://localhost/sistema/cliente.php
+
+### GET BY ID
+GET http://localhost/sistema/cliente.php?id=1
+
+### PUT
+PUT http://localhost/sistema/cliente.php?id=1
+Content-Type: application/json
+
+{
+    "nome": "Maria",
+    "sobrenome": "Souza",
+    "email": "maria@example.com",
+    "telefone": "(11) 98888-7777"
+}
